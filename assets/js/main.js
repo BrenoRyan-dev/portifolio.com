@@ -2,6 +2,13 @@ const base = "https://brenoryan-dev.github.io/";
 
 const projetos = [
   [
+    "Sistemas chamados",
+    "Abrir chamados para demandas",
+    "sistemas chamados.png",
+    "https://brenoryan-dev.github.io/sistema-chamados/",
+    ["JavaScript", "HTML"],
+  ],
+  [
     "Consulta CEP",
     "Busca endereço pelo CEP consumindo a API pública ViaCEP, com máscara, validação e tratamento de erros.",
     "consulta-cep.png",
